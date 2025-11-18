@@ -1,9 +1,6 @@
 *** Settings ***
 Library  SeleniumLibrary
 
-
-
-
 *** Variables ***
 ${URL}      https://parabank.parasoft.com/
 ${browser}      chrome
