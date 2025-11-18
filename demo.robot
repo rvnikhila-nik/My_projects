@@ -6,6 +6,8 @@ ${URL}      https://parabank.parasoft.com/
 ${browser}      chrome
 ${User_name}        john
 ${Password}     demo
+${V}            Variable
+
 
 
 *** Test Cases ***
@@ -25,5 +27,5 @@ Mini/maxi
     sleep       5s
     minimize browser window
     maximize browser window
-    sleep       8s
+    sleep       1s
 
