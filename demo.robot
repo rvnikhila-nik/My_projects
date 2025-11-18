@@ -25,5 +25,5 @@ Mini/maxi
     sleep       5s
     minimize browser window
     maximize browser window
-    sleep       6s
+    sleep       8s
 
